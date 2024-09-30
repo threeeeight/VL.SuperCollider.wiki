@@ -1,4 +1,4 @@
-## VL
+### VL
 
 Detect if a node is connected downstream<br />
 https://discourse.vvvv.org/t/detect-if-a-node-is-connected-downstream/20878
@@ -9,7 +9,7 @@ https://discourse.vvvv.org/t/dispose-questions/21110
 Starting the server<br />
 https://discourse.vvvv.org/t/start-supercollider-server-in-background/20532/4
 
-## SuperCollider
+### SuperCollider
 
 Side by side comparison of direction communication vs. sclang<br />
 https://doc.sccode.org/Guides/NodeMessaging.html
@@ -26,7 +26,7 @@ https://scsynth.org/t/how-to-send-raw-osc-to-create-a-simple-sound/7166/6
 Parsing SynthDef as binary format<br />
 https://scsynth.org/t/parse-synthdef-for-transmission-to-server/6497/6
 
-## Others
+### Others
 
-Supriya SuperCollider implementation in Python
+Supriya SuperCollider implementation in Python<br />
 https://github.com/josiah-wolf-oberholtzer/supriya
